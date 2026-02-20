@@ -40,7 +40,7 @@
   "devDependencies": {
     "@algolia/client-search": "~4.14.2",
     "@babel/core": "~7.26.0",
-    "@babel/runtime": "~7.26.0",
+    "@babel/runtime": "~7.28.6",
     "@docusaurus/types": "2.3.1",
     "@types/js-cookie": "3.0.2",
     "@types/node": "16.18.12",
@@ -52,6 +52,6 @@
     "remark-cross-site-link-plugin": "workspace:*",
     "site-config": "workspace:*",
     "typescript": "~5.4.2",
-    "webpack": "~5.72.0"
+    "webpack": "~5.105.2"
   }
 }
